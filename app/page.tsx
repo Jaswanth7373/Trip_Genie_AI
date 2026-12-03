@@ -14,7 +14,7 @@ const STEPS = [
   ["Explore and customise", "Chat to swap activities, cut the budget or react to the weather. The plan updates, not just the text."],
 ];
 const FEATURES = [
-  [Sparkles, "AI itinerary generation", "Gemini selects and describes curated places; every answer is validated before you see it."],
+  [Sparkles, "AI itinerary generation", "Groq AI selects and describes curated places; every answer is validated before you see it."],
   [PiggyBank, "Budget Guardian", "Live over/under status, one-click optimisation and a per-person split."],
   [CloudSun, "Weather-aware planning", "Real forecasts from Open-Meteo suggest indoor swaps when rain is likely."],
   [Map, "Interactive maps", "Click any activity to find it on the map. Coordinates come from our curated dataset only."],

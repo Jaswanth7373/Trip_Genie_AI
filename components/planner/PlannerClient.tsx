@@ -69,7 +69,7 @@ export function PlannerClient() {
       apply(j.parsed);
       const miss: { key: string; question: string }[] = j.missing;
       setMissing(miss.map((m) => m.key));
-      setMsg(miss.length ? { tone: "amber", text: `Got it. I still need: ${miss.map((m) => m.question).join(" ")}` } : { tone: "green", text: `Details filled in (${j.source === "gemini" ? "AI" : "rule-based"} extraction). Review below and generate your plan.` });
+      setMsg(miss.length ? { tone: "amber", text: `Got it. I still need: ${miss.map((m) => m.question).join(" ")}` } : { tone: "green", text: `Details filled in (${j.source === "rules" ? "rule-based" : "Groq AI"} extraction). Review below and generate your plan.` });
       if (miss.some((m) => m.key === "destinationId")) setShowRank(true);
     } catch (e) { setMsg({ tone: "red", text: (e as Error).message }); } finally { setParsing(false); }
   }

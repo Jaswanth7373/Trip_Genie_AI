@@ -20,7 +20,7 @@ describe("zod schemas", () => {
   });
 });
 
-describe("Gemini wrapper", () => {
+describe("AI wrapper (Groq)", () => {
   const good = JSON.stringify({ title: "Kerala trip", summary: "A nice trip to Kerala.", days: [{ day: 1, title: "d", slots: [] }], tips: [], reasons: [] });
   it("retries once on malformed JSON then succeeds", async () => {
     let n = 0;
@@ -33,7 +33,7 @@ describe("Gemini wrapper", () => {
     expect(n).toBe(2);
   });
   it("planTrip works with no API key (demo mode)", async () => {
-    delete process.env.GEMINI_API_KEY;
+    delete process.env.GROQ_API_KEY;
     const { trip, warnings } = await planTrip(req());
     expect(trip.source).toBe("demo"); expect(warnings[0]).toMatch(/Demo mode/);
   });

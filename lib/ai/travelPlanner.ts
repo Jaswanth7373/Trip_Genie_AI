@@ -43,7 +43,7 @@ export async function planTrip(input: unknown): Promise<{ trip: Trip; warnings: 
       warnings.push(`AI planning unavailable (${(e as Error).message}); used the built-in planner instead.`);
     }
   } else {
-    warnings.push("Demo mode: no GEMINI_API_KEY set, so the built-in planner was used.");
+    warnings.push("Demo mode: no GROQ_API_KEY set, so the built-in planner was used.");
   }
 
   const trip = TripSchema.parse(buildTrip(req, { ai, customAi }));

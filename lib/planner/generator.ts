@@ -210,11 +210,11 @@ export function buildTrip(req: TripRequest, o: BuildOpts = {}): Trip {
   let source: Trip["source"] = "demo";
   if (o.ai && !o.keepDays && !isCustom) {
     const merged = overlayAiPlan(days, o.ai, dest.id);
-    if (merged) { days = merged.days; source = "gemini"; if (merged.invalid) notes.push(`${merged.invalid} AI-suggested place(s) were not in our curated dataset and were replaced.`); }
+    if (merged) { days = merged.days; source = "groq"; if (merged.invalid) notes.push(`${merged.invalid} AI-suggested place(s) were not in our curated dataset and were replaced.`); }
     else notes.push("The AI plan referenced places outside our curated dataset, so a rule-based itinerary was used instead.");
   } else if (o.customAi && !o.keepDays && isCustom) {
     days = overlayCustomAiPlan(days, o.customAi, dest, frugal);
-    source = "gemini";
+    source = "groq";
   }
   const tOpts = transportOptions(req, dest);
   const mode = resolveMode(req, tOpts);

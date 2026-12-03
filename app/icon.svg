@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tg-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1f6d5c"/>
+      <stop offset="100%" stop-color="#113b32"/>
+    </linearGradient>
+    <linearGradient id="tg-gold" x1="20" y1="16" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff8e1"/>
+      <stop offset="100%" stop-color="#efc56c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#tg-bg)" stroke="#3e8b77" stroke-width="2"/>
+  <circle cx="32" cy="33" r="19" stroke="#b8d6c8" stroke-opacity="0.32" stroke-width="1.5"/>
+  <path d="M41.5 22.5L35.2 35.8L22.5 41.5L28.8 28.2L41.5 22.5Z" fill="url(#tg-gold)"/>
+  <path d="M41.5 22.5L35.2 35.8L32 32.5L41.5 22.5Z" fill="#fffef6"/>
+  <circle cx="32" cy="32.5" r="2.6" fill="#144439"/>
+  <path d="M48 13L49.4 16.6L53 18L49.4 19.4L48 23L46.6 19.4L43 18L46.6 16.6L48 13Z" fill="#f4cf7a"/>
+</svg>

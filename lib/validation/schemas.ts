@@ -110,7 +110,7 @@ export const TripSchema = z.object({
   tips: z.array(z.string()),
   reasons: z.array(z.object({ item: z.string(), why: z.string() })),
   notes: z.array(z.string()),
-  source: z.enum(["gemini", "demo"]),
+  source: z.enum(["groq", "gemini", "demo"]),
   frugal: z.boolean().default(false),
   chat: z.array(ChatMessageSchema).default([]),
 });

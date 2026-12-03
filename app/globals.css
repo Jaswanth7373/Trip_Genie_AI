@@ -264,7 +264,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 /* Trip Dashboard */
 .tg-trip-header { position: relative; overflow: hidden; border-radius: 26px; background-size: cover; background-position: center 50%; padding: clamp(24px, 4vw, 48px); color: #fff9eb; box-shadow: 0 22px 44px -22px rgba(17, 52, 43, .55); }
 .tg-trip-title { color: #fff9eb; font-family: var(--tg-display); font-size: clamp(31px, 4.2vw, 54px); letter-spacing: -.04em; font-weight: 400; text-shadow: 0 2px 16px rgba(10, 30, 25, .45); }
-.tg-trip-header .text-slate-600, .tg-trip-header .text-slate-700 { color: #edf4ed; line-height: 1.65; }
+.tg-trip-sub, .tg-trip-meta { color: #edf4ed; line-height: 1.65; }
 .tg-trip-header .tg-button { white-space: nowrap; }
 .tg-dashboard-grid h2 { color: var(--tg-ink); letter-spacing: -.025em; }
 .tg-dashboard-grid > div > section > h2 { font-family: var(--tg-display); font-size: 30px; font-weight: 400; }

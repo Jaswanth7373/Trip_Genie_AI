@@ -88,9 +88,9 @@ export const ESSENTIALS: { key: "destinationId" | "days" | "travelers" | "budget
 ];
 export const missingEssentials = (p: ParsedRequest) => ESSENTIALS.filter((e) => p[e.key] == null);
 
-export async function parseRequestText(text: string): Promise<{ parsed: ParsedRequest; source: "gemini" | "rules"; missing: typeof ESSENTIALS }> {
+export async function parseRequestText(text: string): Promise<{ parsed: ParsedRequest; source: "groq" | "rules"; missing: typeof ESSENTIALS }> {
   const rules = parseHeuristic(text);
-  let parsed = rules, source: "gemini" | "rules" = "rules";
+  let parsed = rules, source: "groq" | "rules" = "rules";
   if (isGeminiConfigured()) {
     try {
       const ai = await callGeminiJson(PARSE_SYSTEM, text, ParsedRequestSchema, { timeoutMs: 4500, retries: 0 });
@@ -100,7 +100,7 @@ export async function parseRequestText(text: string): Promise<{ parsed: ParsedRe
         parsed.customDestinationName = ai.destinationId;
         parsed.destinationId = rules.destinationId;
       }
-      source = "gemini";
+      source = "groq";
     } catch { /* fall back to rules */ }
   }
   if (!parsed.destinationId && parsed.customDestinationName) {
